@@ -51,7 +51,7 @@ sudo yum install git nodejs -y
 ### 3. Clone GitHub Repository
 
 ```bash
-sudo git clone YOUR_GITHUB_REPOSITORY_URL
+sudo git clone https://github.com/Rohit-jadhav-1208/nodejs.app-project
 ```
 
 ### 4. Navigate to Project Directory
