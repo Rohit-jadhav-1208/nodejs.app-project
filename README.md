@@ -77,7 +77,7 @@ node app.js
 Open the following URL in your browser:
 
 ```text
-http://YOUR_PUBLIC_IP:3000
+http://3.91.243.108:3000
 ```
 
 ## Running Application in Background Using PM2
